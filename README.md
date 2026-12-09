@@ -1,3 +1,7 @@
+(Esse repositório não é a original, a original está privada. Quando Slimites lançar, esse repositório será excluido.)
+
+---
+
 <p align="center">
   <img height="136" alt="Slimites" src="https://github.com/user-attachments/assets/07492c08-e953-4a1f-aa30-1b76fc35fcb6" />
 </p>
