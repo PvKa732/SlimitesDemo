@@ -23,7 +23,7 @@ O objetivo do Slimites, além de **ser uma ferramenta**, é ajudar o usuário á
 ## Categorias
 
 ### O que temos até agora:
-`Estudos` : Ferramentas de cronometro, e cronometro pomodoro
+<img src="https://github.com/user-attachments/assets/c3a3ea1e-7ca6-4bc9-8ee5-b6ec1f88ac53" width="23" align="top" />&nbsp;&nbsp;&nbsp;`Estudos` : Ferramentas de cronometro, e cronometro pomodoro
 
 ## Como baixar? E para acessar o aplicativo?
 
