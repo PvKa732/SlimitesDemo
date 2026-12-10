@@ -9,7 +9,7 @@
 #
 <p align="center">
   <img height="136" alt="EM DESENOVLIMENTO" src="https://img.shields.io/badge/Educa%C3%A7%C3%A3o-orange?style=for-the-badge" />
-  <img height="136" alt="EM DESENOVLIMENTO" src="https://img.shields.io/badge/EM%20DESENVOLVIMENTO-brightgreen?style=for-the-badge&label=STATU" />
+  <img height="136" alt="EM DESENOVLIMENTO" src="https://img.shields.io/badge/EM%20DESENVOLVIMENTO-brightgreen?style=for-the-badge&label=STATUS" />
 </p>
 
 Slimites (Nome original "Supera Limites"), fundando em 26 de Setembro de 2026, as 1:41 da madrugada, feito totalmente no [Python](https://www.python.org), framework utilizado [Flet](https://flet.dev), um aplicativo feito por um Programador Iniciante, totalmente gratuito, com o principal objetivo de ser o meu melhor aplicativo do ano.
