@@ -29,7 +29,9 @@ O objetivo do Slimites, além de **ser uma ferramenta**, é ajudar o usuário á
 
 Slimites ainda não foi lançado, a primeira versão não terá para Android, somente para Windows
 
-Quando o aplicativo for lançado, será disponibilizado um botão com o link de download direto, o que você precisa fazer é só clicar e baixar. Você também pode baixar o código e baixar os `requirements.txt` (tudo isso com o terminal dentro da pasta)
+Quando o aplicativo for lançado, será disponibilizado um botão com o link de download direto, o que você precisa fazer é só clicar e baixar.
+
+Você também pode baixar o código e baixar os `requirements.txt` (tudo isso com o terminal dentro da pasta)
 
 ```
 pip install -r requirements-dev.txt
